@@ -8,11 +8,11 @@
 cd app
 ```
 ```
- meteor npm install
+meteor npm install
 ```
 4. Once the program has finished installing the necessary packages, you can run this command to deploy the application:
 ```
 meteor npm run start
 ```
-Note that if you are running the application for the first time, it might take a few minutes for the application to load.
+*Note that if you are running the application for the first time, it might take a few minutes for the application to load.
 5.
