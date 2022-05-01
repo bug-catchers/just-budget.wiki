@@ -33,7 +33,7 @@ User can also delete their entries of income/spending by clicking on the trash i
 ![Screenshot 2022-04-30 182104](https://user-images.githubusercontent.com/56109593/166132101-cbe11a15-0ae4-4141-a6eb-d4b6cd14ec0d.png)
 2. From there the user can select the appropriate option describing their report(Bug report, Requesting Support, Requesting Account/Data Removal and Others).
 ![image](https://user-images.githubusercontent.com/56109593/166132237-30a8aae2-9c70-46cc-8b4e-ad02e56c10ea.png)
-
+We will receive the feedback/request/report in the form of a email, and we will choose an appropriate action as a response.
 
 
 
