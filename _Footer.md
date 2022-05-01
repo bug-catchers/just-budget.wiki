@@ -1,2 +1,2 @@
 # Copyright
-©, 2022. bug-catchers
+Copyright, 2022. bug-catchers
