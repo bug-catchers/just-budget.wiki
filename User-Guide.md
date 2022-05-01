@@ -28,8 +28,12 @@ The page should display the budget planner the user has already created.
 ![image](https://user-images.githubusercontent.com/56109593/166131748-efb60dc9-9889-44f8-9f36-74669d61a35f.png)
 User can also delete their entries of income/spending by clicking on the trash icon on the right of the item.
 
-# Requesting support, submitting bug reports and other miscellaneous requests
-1. To request support, submit bug reports or other miscellaneous requests via the Feedback page, users can click on the "Send us your feedback" link on the footer of Just Budget 
+# Requesting support, bug reports, requesting account/data removal and other miscellaneous requests
+1. To request support, submit bug reports or other miscellaneous requests via the Feedback page, users can click on the "Send us your feedback" link on the footer of Just Budget(highlighted in the picture below).
+![Screenshot 2022-04-30 182104](https://user-images.githubusercontent.com/56109593/166132101-cbe11a15-0ae4-4141-a6eb-d4b6cd14ec0d.png)
+2. From there the user can select the appropriate option describing their report(Bug report, Requesting Support, Requesting Account/Data Removal and Others).
+![image](https://user-images.githubusercontent.com/56109593/166132237-30a8aae2-9c70-46cc-8b4e-ad02e56c10ea.png)
+
 
 
 
