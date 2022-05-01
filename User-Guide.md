@@ -36,5 +36,15 @@ Clicking on the delete button on the planner will remove the planner from user's
 ![image](https://user-images.githubusercontent.com/56109593/166132237-30a8aae2-9c70-46cc-8b4e-ad02e56c10ea.png)
 We will receive the feedback/request/report in the form of a email, and we will choose an appropriate action as a response.
 
+# Security Notes, Caveats and Disclaimers
+
+## Feedback Email
+* For the release of Just Budget we removed the send email from the Feedback page due to security reasons, if you were to deploy Just Budget the email feature will _**NOT**_ work.
+* The feedback email is a proof of concept on how we could maintain the project and response to future threats.
+* If you want to deploy Just Budget and use your own email for the feedback email feature you will have to:
+  * Insert your email URL in \just-budget\app\imports\startup\server\Mail.js under the ```process.env.MAIL_URL=``` section
+    * For security reasons you might want to use [App Password](https://support.google.com/accounts/answer/185833?hl=en) if you are using Gmail.
+
+
 
 
