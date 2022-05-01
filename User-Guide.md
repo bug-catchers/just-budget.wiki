@@ -14,5 +14,23 @@ meteor npm install
 ```
 meteor npm run start
 ```
+Which should produce the following output:
+```
+PS C:\Users\chakh\Documents\GitHub\just-budget\app> meteor npm run start
+
+> meteor-application-template-react@ start C:\Users\chakh\Documents\GitHub\just-budget\app
+> meteor --no-release-check --exclude-archs web.browser.legacy,web.cordova --settings ../config/settings.development.json
+
+[[[[[ C:\Users\chakh\Documents\GitHub\just-budget\app ]]]]]
+
+=> Started proxy.
+=> Started MongoDB.
+I20220430-17:01:02.571(-10)? Monti APM: completed instrumenting the app
+=> Started your app.
+
+=> App running at: http://localhost:3000/
+   Type Control-C twice to stop.
+```
 *Note that if you are running the application for the first time, it might take a few minutes for the application to load.
-5.
+
+5. You can now connect to http://localhost:3000/ to access the application.
