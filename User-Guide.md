@@ -13,17 +13,21 @@ You will then be prompted with a page that asks you to enter you log in informat
 ![Screenshot 2022-04-30 173429](https://user-images.githubusercontent.com/56109593/166131148-ad5f49c0-04d1-4170-acba-6eb53da7f9dc.png)
 5. User can now access the create the Create Planner page by clicking the "Create Planner" button on the top menu bar.
 To create a new budget planner user will have to enter the year, month and initial balance, these information will help the user keep track of their budget.
-![Screenshot 2022-04-30 173703](https://user-images.githubusercontent.com/56109593/166131262-6bbc5909-d8e8-4f7f-8594-4d96439279bc.png)
+![Screenshot 2022-04-30 124243](https://user-images.githubusercontent.com/56109593/166131727-fa6c2a90-2564-47e9-9503-750117dbcd77.png)
 Hit the "Create" button to create the planner for that year and month, a message should pop up and show you that the planner has been created successfully.
 6. Now the user can access the planners by clicking the "Create Planner" button on the top menu bar.
 ![image](https://user-images.githubusercontent.com/56109593/166131368-368eb06b-3274-48f4-b8fa-abd530486c6d.png)
 The page should display the budget planner the user has already created.
 7. User can add expenses/incomes to a budget planner by clicking the "Add Spending/Income" button on the corresponding budget planner.
 ![image](https://user-images.githubusercontent.com/56109593/166131539-ae56699b-90e0-4f6f-a292-2c412c37fe54.png)
-> * the Name section is for the user indicate what the expenses/income is for.
-> * enter a positive value for income, negative value for expenses.
+* the Name section is for the user indicate what the expenses/income is for.
+* enter a positive value for income, negative value for expenses.
 ![image](https://user-images.githubusercontent.com/56109593/166131623-08b83c0a-fdb1-4911-9818-ea4c240f61cb.png)
 ![Screenshot 2022-04-30 180019](https://user-images.githubusercontent.com/56109593/166131649-acedc7c6-72c2-4b7f-b64a-06dcef9b188a.png)
+8. Users can now view their monthly beginning balance, spending/income, and ending balance from their Budget Planners page.
+![image](https://user-images.githubusercontent.com/56109593/166131748-efb60dc9-9889-44f8-9f36-74669d61a35f.png)
+Users can also delete their entries of income/spending by clicking on the trash icon on the right of the item.
+
 
 
 
