@@ -1,4 +1,4 @@
-# Installing & Deploying The Web Application Locally
+# Installing & Deploying Just Budget Locally
 
 1. To run this application on your own computer, you will first need to install [Meteor](https://www.meteor.com/developers/install).
 2. Once Meteor is installed, download the Just Budget project from GitHub as a ZIP file.
