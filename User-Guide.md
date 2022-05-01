@@ -13,7 +13,7 @@ You will then be prompted with a page that asks you to enter you log in informat
 ![Screenshot 2022-04-30 173429](https://user-images.githubusercontent.com/56109593/166131148-ad5f49c0-04d1-4170-acba-6eb53da7f9dc.png)
 5. User can now access the create the Create Planner page by clicking the "Create Planner" button on the top menu bar.
 To create a new budget planner user will have to enter the year, month and initial balance, these information will help the user keep track of their budget.
-![Screenshot 2022-04-30 124243](https://user-images.githubusercontent.com/56109593/166131727-fa6c2a90-2564-47e9-9503-750117dbcd77.png)
+![Screenshot 2022-04-30 180435](https://user-images.githubusercontent.com/56109593/166135072-65e40e37-ed16-4899-8fc5-b579ea371270.png)
 Hit the "Create" button to create the planner for that year and month, a message should pop up and show you that the planner has been created successfully.
 6. Now the user can access the planners by clicking the "Budget Planner" button on the top menu bar.
 ![image](https://user-images.githubusercontent.com/56109593/166134947-62901afc-6747-47ae-bb35-0e583275fcbe.png)
