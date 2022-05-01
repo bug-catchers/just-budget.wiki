@@ -15,7 +15,7 @@ You will then be prompted with a page that asks you to enter you log in informat
 To create a new budget planner user will have to enter the year, month and initial balance, these information will help the user keep track of their budget.
 ![Screenshot 2022-04-30 124243](https://user-images.githubusercontent.com/56109593/166131727-fa6c2a90-2564-47e9-9503-750117dbcd77.png)
 Hit the "Create" button to create the planner for that year and month, a message should pop up and show you that the planner has been created successfully.
-6. Now the user can access the planners by clicking the "Create Planner" button on the top menu bar.
+6. Now the user can access the planners by clicking the "Budget Planner" button on the top menu bar.
 ![image](https://user-images.githubusercontent.com/56109593/166131368-368eb06b-3274-48f4-b8fa-abd530486c6d.png)
 The page should display the budget planner the user has already created.
 7. User can add expenses/incomes to a budget planner by clicking the "Add Spending/Income" button on the corresponding budget planner.
@@ -24,10 +24,12 @@ The page should display the budget planner the user has already created.
 * enter a positive value for income, negative value for expenses.
 ![image](https://user-images.githubusercontent.com/56109593/166131623-08b83c0a-fdb1-4911-9818-ea4c240f61cb.png)
 ![Screenshot 2022-04-30 180019](https://user-images.githubusercontent.com/56109593/166131649-acedc7c6-72c2-4b7f-b64a-06dcef9b188a.png)
-8. Users can now view their monthly beginning balance, spending/income, and ending balance from their Budget Planners page.
+8. User can now view their monthly beginning balance, spending/income, and ending balance from their Budget Planners page.
 ![image](https://user-images.githubusercontent.com/56109593/166131748-efb60dc9-9889-44f8-9f36-74669d61a35f.png)
-Users can also delete their entries of income/spending by clicking on the trash icon on the right of the item.
+User can also delete their entries of income/spending by clicking on the trash icon on the right of the item.
 
+# Requesting support, submitting bug reports and other miscellaneous requests
+1. To request support, submit bug reports or other miscellaneous requests via the Feedback page, users can click on the "Send us your feedback" link on the footer of Just Budget 
 
 
 
